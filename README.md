@@ -1,6 +1,6 @@
 # homebrew-x
 
-Personal [Homebrew](https://brew.sh) tap for CLI tools created by [@yejifeng](https://github.com/yejifeng).
+Personal [Homebrew](https://brew.sh) tap for X created by [@yejifeng](https://github.com/yejifeng).
 
 ## Installation
 
