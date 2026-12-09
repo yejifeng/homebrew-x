@@ -5,23 +5,23 @@
 class Cfgmerge < Formula
   desc "Interactive config file merge and deployment tool (similar to FreeBSD's mergemaster)."
   homepage "https://github.com/yejifeng/cfgmerge"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   depends_on "diffutils"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yejifeng/cfgmerge/releases/download/v0.6.0/cfgmerge_0.6.0_darwin_amd64.tar.gz"
-      sha256 "aa71b8ff9d95e0dde88f96cc5ba694bb023b7fa8f8ab4c75d0db8df760631ab9"
+      url "https://github.com/yejifeng/cfgmerge/releases/download/v0.7.0/cfgmerge_0.7.0_darwin_amd64.tar.gz"
+      sha256 "918a369a566642c15ed60fa3e09c3fe68c9ad22d3bdbfb42aec7c6eb30ea8815"
 
       define_method(:install) do
         bin.install "cfgmerge"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yejifeng/cfgmerge/releases/download/v0.6.0/cfgmerge_0.6.0_darwin_arm64.tar.gz"
-      sha256 "e26bf75a0c064742ea4f2c4da034d772d665bf3d659244cb05cfa7c32eff8785"
+      url "https://github.com/yejifeng/cfgmerge/releases/download/v0.7.0/cfgmerge_0.7.0_darwin_arm64.tar.gz"
+      sha256 "39c95d5a4bbcf6ac9de29f5828181b1b0bb169d68a69a34d81b7e4e3f0f15e44"
 
       define_method(:install) do
         bin.install "cfgmerge"
@@ -31,15 +31,15 @@ class Cfgmerge < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yejifeng/cfgmerge/releases/download/v0.6.0/cfgmerge_0.6.0_linux_amd64.tar.gz"
-      sha256 "65b19bb9483cf1e8a9f507f91d3b8915a84f3215845bf5bbf193f518149041fa"
+      url "https://github.com/yejifeng/cfgmerge/releases/download/v0.7.0/cfgmerge_0.7.0_linux_amd64.tar.gz"
+      sha256 "f66af5aa6085e696d25961750531c9af3015bdad8c31800ad680c8c941109712"
       define_method(:install) do
         bin.install "cfgmerge"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yejifeng/cfgmerge/releases/download/v0.6.0/cfgmerge_0.6.0_linux_arm64.tar.gz"
-      sha256 "10abd9f32a73fc16e937be1b94cfc6e4ae2cb8852477a8a8e818001062a3bd2e"
+      url "https://github.com/yejifeng/cfgmerge/releases/download/v0.7.0/cfgmerge_0.7.0_linux_arm64.tar.gz"
+      sha256 "02f8572b8e1e619ebbb94e0d5e59fc8f24253483322c82e22a94cc3e0d773f25"
       define_method(:install) do
         bin.install "cfgmerge"
       end
