@@ -6,12 +6,12 @@ Personal [Homebrew](https://brew.sh) tap for CLI tools created by [@yejifeng](ht
 
 ### Quick Install
 ```bash
-brew install yejifeng/tools/<formula>
+brew install yejifeng/x/<formula>
 ```
 
 ### Or Tap First
 ```bash
-brew tap yejifeng/tools
+brew tap yejifeng/x
 brew install <formula>
 ```
 
@@ -19,13 +19,13 @@ brew install <formula>
 
 | Tool | Description | Install Command |
 | :--- | :--- | :--- |
-| **[cfgmerge](https://github.com/yejifeng/cfgmerge)** | Interactive config file merge and deployment tool (similar to FreeBSD's `mergemaster`). | `brew install yejifeng/tools/cfgmerge` |
+| **[cfgmerge](https://github.com/yejifeng/cfgmerge)** | Interactive config file merge and deployment tool (similar to FreeBSD's `mergemaster`). | `brew install yejifeng/x/cfgmerge` |
 
 ## Upgrade & Uninstall
 
 ```bash
 # Upgrade a specific tool
-brew upgrade yejifeng/tools/cfgmerge
+brew upgrade yejifeng/x/cfgmerge
 
 # Uninstall
 brew uninstall cfgmerge
