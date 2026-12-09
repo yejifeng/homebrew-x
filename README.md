@@ -1,4 +1,4 @@
-# homebrew-tools
+# homebrew-x
 
 Personal [Homebrew](https://brew.sh) tap for CLI tools created by [@yejifeng](https://github.com/yejifeng).
 
